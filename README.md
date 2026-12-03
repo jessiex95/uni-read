@@ -2,6 +2,8 @@
 
 A phonics spelling game for kids. Walk the unicorn to the letters, in order, to spell the word.
 
+Built for my kids — optimized for their iPad screen size.
+
 **Play it:** https://jessiex95.github.io/uni-read/
 **Privacy policy:** https://jessiex95.github.io/uni-read/privacy.html
 
@@ -17,4 +19,4 @@ A phonics spelling game for kids. Walk the unicorn to the letters, in order, to 
 - Works fully offline after the first visit — a single self-contained page, no build step
 - No data collection, no ads, no analytics, no accounts, no links out, no pop-ups
 
-Designed and built by Jessie Xue, product designer. Made for my daughters, learning to read.
+Made for my daughters, learning to read.
