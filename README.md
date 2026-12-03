@@ -1,8 +1,20 @@
 # Uni Read
 
-A phonics and sight-word spelling game for kids. Walk the unicorn to the letters in order to spell the word.
+A phonics spelling game for kids. Walk the unicorn to the letters, in order, to spell the word.
 
-- Play: https://jessiex95.github.io/uni-read/
-- Privacy policy: https://jessiex95.github.io/uni-read/privacy.html
+**Play it:** https://jessiex95.github.io/uni-read/
+**Privacy policy:** https://jessiex95.github.io/uni-read/privacy.html
 
-Works fully offline after the first visit. No data collection, ads, analytics, links or pop-ups.
+## How it plays
+
+- 3-letter and 4-letter word modes
+- Tap a letter to hear its sound; tap the speaker to hear the word
+- A gift unlocks every 4 wins
+- Progress is saved on the device
+
+## Built for kids, and for parents
+
+- Works fully offline after the first visit — a single self-contained page, no build step
+- No data collection, no ads, no analytics, no accounts, no links out, no pop-ups
+
+Designed and built by Jessie Xue, product designer. Made for my daughters, learning to read.
